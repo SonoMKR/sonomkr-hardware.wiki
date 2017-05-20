@@ -1,0 +1,3 @@
+Description of the power management : external power, battery, consumption...
+
+To be continued.
