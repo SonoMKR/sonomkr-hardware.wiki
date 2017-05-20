@@ -7,9 +7,9 @@ The first version of the microphone was conceived with the famous electret-capsu
 
 This capsule is [apparently](http://www.diyaudio.com/forums/parts/230336-panasonic-wm-61a-mic-capsule-discontinued.html) no-longer made, and can only be found on alternative seller (Ebay...) and yet at [Digikey](https://www.digikey.fr/product-detail/fr/panasonic-electronic-components/WM-61A/P9925-ND/252843), has to be B-stock. Note that a couple of capsule seems to be quite equivalent.
 
-##Electronic
+## Electronic
 
-##Design implementation
+## Design implementation
 
 To be continued.
 
